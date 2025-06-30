@@ -1,4 +1,4 @@
-# How to install Frog Displays
+# Installation
 1. Download the mod (e.g. from [Modrinth](https://modrinth.com/mod/frogdisplays))
 2. Install the Fabric
 3. Go to the game directory
