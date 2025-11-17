@@ -1,1 +1,1 @@
-Welcome to the Frog Displays wiki!
+Welcome to the Dream Displays wiki!
