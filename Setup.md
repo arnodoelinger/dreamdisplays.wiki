@@ -46,7 +46,7 @@ cooldown = 30
 ```toml
 [storage]
 # Storage type: SQLITE or MYSQL
-# If using MYSQL, fill in the connection details below.
+# If using MYSQL, fill in the connection details below
 type = "SQLITE"
 host = "localhost"
 port = "3306"
