@@ -1,4 +1,3 @@
-# Configuration
 If you are a server owner and want to learn more about the plugin's configuration, this guide is for you! Here you will find a detailed explanation of every config option.
 
 ```toml
