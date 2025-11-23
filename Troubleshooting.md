@@ -11,3 +11,5 @@ If you don’t have Homebrew yet, install it with:
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
+# Singleplayer
+At the moment, the mod does not work in singleplayer. Support for singleplayer mode is planned, but not yet implemented.
