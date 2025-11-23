@@ -1,4 +1,4 @@
-# Home
+# Welcome
 Welcome to the Dream Displays wiki!
 
 Use the menu on the right side of the page. There you will find links to all important sections, including:
