@@ -1,4 +1,4 @@
-# Welcome to the Dream Displays wiki!
+Welcome to the Dream Displays wiki!
 
 Dream Displays lets you build in-world video screens in Minecraft that play YouTube, Twitch, Kick, Vimeo, and pretty much any direct video link — synced across every player who's looking at it.
 
