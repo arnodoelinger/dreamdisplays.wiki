@@ -4,3 +4,5 @@ Dream Displays lets you build in-world video screens in Minecraft that play YouT
 
 > [!NOTE]
 > This wiki was rewritten for the 1.9.x release. If something here doesn't match what you see in-game, please [open an issue](https://github.com/arnodoelinger/dreamdisplays/issues).
+
+<img alt="Dream Displays 1.9.0" src="https://github.com/user-attachments/assets/1f77d7fb-3d3c-4e6e-a733-9e859b05e9ab" />
