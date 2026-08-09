@@ -1,8 +1,11 @@
-Welcome to the Dream Displays wiki!
+# Welcome to the Dream Displays wiki!
 
-Use the menu on the right side of the page. There you will find links to all important sections, including:
-- How to use – how to install the mod and plugin and setup a display
-- Configuration – for server admins
-- Troubleshooting – solutions
+Dream Displays lets you build in-world video screens in Minecraft that play YouTube, Twitch, Kick, Vimeo, and pretty much any direct video link — synced across every player who's looking at it.
 
-More pages will be added soon. Thank you for using Dream Displays!
+> [!NOTE]
+> This wiki was rewritten for the 1.9.x release. If something here doesn't match what you see in-game, please [open an issue](https://github.com/arnodoelinger/dreamdisplays/issues).
+
+## Where to start
+Read these in order:
+1. [Installation]() — get the mod and plugin running
+2. [Using displays]() — build your first display and learn the in-game menu
